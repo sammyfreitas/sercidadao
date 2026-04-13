@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SerCidadão - Sistema Administrativo</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="icon" href="logo.ico">
+</head>
+
+<body>
+  <div class="social-bar">
+    <div class="social-bar-left">
+      <span class="social-mini-logo">
+        <img src="logo.png" alt="Logo" style="height: 30px; vertical-align: middle;">
+      </span>
+      <span class="social-label">ONG SerCidadão</span>
+    </div>
+
+    <div class="social-icons">
+      <a href="https://wa.me/5521984855933" target="_blank" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <a href="https://www.instagram.com/sercidadao/" target="_blank" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com/sercidadao/?locale=pt_BR" target="_blank" aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+      <a href="https://www.youtube.com/channel/UCkwOvfk8rM1kNEMdzQNt9vg" target="_blank" aria-label="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+      <a href="https://www.linkedin.com/company/sercidad%C3%A3o/" target="_blank" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="container">
+    <header class="hero">
+      <div class="hero-texto">
+        <div class="logo-area">
+          <div class="logo-loja">
+            <img src="logo.png" alt="Logo" style="height: 70px; vertical-align: middle;">
+          </div>
+
+          <div>
+            <p class="hero-tag">Sistema CRUD • Spring Boot + MySQL</p>
+            <h1>SerCidadão</h1>
+          </div>
+        </div>
+
+        <p class="hero-subtitulo">
+          Painel administrativo para gerenciar alunos, cursos, professores e apoiadores
+          da ONG SerCidadão com uma interface moderna, organizada e pronta para consumir sua API.
+        </p>
+
+        <div class="hero-destaques">
+          <div class="destaque-pill">
+            <i class="fa-solid fa-user-graduate"></i>
+            <span>Alunos</span>
+          </div>
+          <div class="destaque-pill">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <span>Cursos</span>
+          </div>
+          <div class="destaque-pill">
+            <i class="fa-solid fa-chalkboard-user"></i>
+            <span>Professores</span>
+          </div>
+          <div class="destaque-pill">
+            <i class="fa-solid fa-handshake-angle"></i>
+            <span>Apoiadores</span>
+          </div>
+        </div>
+
+        <div class="menu-links">
+          <a href="https://www.sercidadao.org.br/" target="_blank">Página principal</a>
+          <a href="https://www.sercidadao.org.br/sobre" target="_blank">Sobre</a>
+          <a href="https://www.sercidadao.org.br/projetos" target="_blank">Projetos</a>
+          <a href="https://www.sercidadao.org.br/noticias" target="_blank">Notícias</a>
+          <a href="https://www.sercidadao.org.br/contato" target="_blank">Contato</a>
+        </div>
+      </div>
+
+      <div class="hero-banner" aria-hidden="true">
+        <div class="banner-circulo banner-circulo-1"></div>
+        <div class="banner-circulo banner-circulo-2"></div>
+
+        <div class="banner-sercidadao">
+          <div class="icone-banner bloco-1">
+            <i class="fa-solid fa-user-graduate"></i>
+          </div>
+          <div class="icone-banner bloco-2">
+            <i class="fa-solid fa-book"></i>
+          </div>
+          <div class="icone-banner bloco-3">
+            <i class="fa-solid fa-people-group"></i>
+          </div>
+          <div class="icone-banner bloco-4">
+            <i class="fa-solid fa-handshake-angle"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card card-entidades">
+      <div class="card-top">
+        <div>
+          <h2>Escolha a entidade</h2>
+          <p class="texto-secundario">Selecione o que deseja gerenciar no sistema SerCidadão</p>
+        </div>
+      </div>
+
+      <div class="option-buttons option-buttons-4">
+        <button class="option-btn active" data-entidade="alunos" type="button">
+          <div class="option-icon">
+            <i class="fa-solid fa-user-graduate"></i>
+          </div>
+          <span class="option-title">Alunos</span>
+          <small>cadastro e acompanhamento</small>
+        </button>
+
+        <button class="option-btn" data-entidade="cursos" type="button">
+          <div class="option-icon">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <span class="option-title">Cursos</span>
+          <small>turmas e vagas</small>
+        </button>
+
+        <button class="option-btn" data-entidade="professores" type="button">
+          <div class="option-icon">
+            <i class="fa-solid fa-chalkboard-user"></i>
+          </div>
+          <span class="option-title">Professores</span>
+          <small>equipe pedagógica</small>
+        </button>
+
+        <button class="option-btn" data-entidade="apoiadores" type="button">
+          <div class="option-icon">
+            <i class="fa-solid fa-handshake-angle"></i>
+          </div>
+          <span class="option-title">Apoiadores</span>
+          <small>empresas e voluntários</small>
+        </button>
+      </div>
+
+      <div class="acoes-topo">
+        <button id="btnListar" class="btn-principal" type="button">
+          <i class="fa-solid fa-list"></i>
+          Listar todos
+        </button>
+      </div>
+    </section>
+
+    <div class="acoes-topo">
+      <button id="btnListar" class="btn-principal" type="button">
+        <i class="fa-solid fa-list"></i>
+        Listar todos
+      </button>
+    </div>
+    </section>
+
+    <section class="grid-duplo">
+      <div class="card">
+        <div class="card-title-icon">
+          <span><i class="fa-solid fa-magnifying-glass"></i></span>
+          <h2>Buscar por ID</h2>
+        </div>
+
+        <label for="buscarId">ID</label>
+        <input type="number" id="buscarId" placeholder="Digite o ID">
+
+        <button id="btnBuscarId" class="btn-principal" type="button">
+          <i class="fa-solid fa-fingerprint"></i>
+          Buscar por ID
+        </button>
+      </div>
+
+      <div class="card">
+        <div class="card-title-icon">
+          <span><i class="fa-solid fa-user-check"></i></span>
+          <h2>Buscar por Nome</h2>
+        </div>
+
+        <label for="buscarNome">Nome</label>
+        <input type="text" id="buscarNome" placeholder="Digite o nome">
+
+        <button id="btnBuscarNome" class="btn-principal" type="button">
+          <i class="fa-solid fa-search"></i>
+          Buscar por Nome
+        </button>
+
+        <small id="avisoBuscaNome" class="aviso-campo"></small>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title-icon">
+        <span><i class="fa-solid fa-pen-to-square"></i></span>
+        <h2>Adicionar / Atualizar / Deletar</h2>
+      </div>
+
+      <label for="idRegistro">ID do registro</label>
+      <input type="number" id="idRegistro"
+        placeholder="Para atualizar ou deletar. Ao sair do campo, os dados serão carregados.">
+
+      <div id="formularioDinamico" class="grid-formulario"></div>
+
+      <div class="botoes-formulario">
+        <button id="btnAdicionar" class="btn-principal" type="button">
+          <i class="fa-solid fa-plus"></i>
+          Adicionar
+        </button>
+
+        <button id="btnAtualizar" class="btn-principal" type="button">
+          <i class="fa-solid fa-rotate"></i>
+          Atualizar
+        </button>
+
+        <button id="btnDeletar" class="btn-danger" type="button">
+          <i class="fa-solid fa-trash"></i>
+          Deletar
+        </button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title-icon">
+        <span><i class="fa-solid fa-table"></i></span>
+        <h2>Tabela de Resultados</h2>
+      </div>
+
+      <div id="tabelaWrapper" class="tabela-wrapper">
+        <p class="sem-dados">Nenhum dado carregado.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title-icon">
+        <span><i class="fa-solid fa-circle-info"></i></span>
+        <h2>Mensagem</h2>
+      </div>
+
+      <div id="mensagem" class="mensagem neutra">Aguardando ação...</div>
+    </section>
+
+    <section class="card">
+      <div class="card-title-icon">
+        <span><i class="fa-solid fa-code"></i></span>
+        <h2>Resultado JSON (debug)</h2>
+      </div>
+
+      <pre id="resultado">Nenhum dado carregado.</pre>
+    </section>
+
+    <section class="grid-duplo">
+      <div class="card">
+        <div class="card-title-icon">
+          <span><i class="fa-solid fa-address-card"></i></span>
+          <h2>Contato</h2>
+        </div>
+
+        <div class="contato-info">
+          <p><strong>Projeto criado por:</strong> Igor Lima de Andrade</p>
+          <p><strong>Telefone:</strong> 21 2221-8830</p>
+          <p><strong>E-mail:</strong> sercidadao@sercidadao.org.br</p>
+          <p><strong>Endereço:</strong> Rua Fernanda, 140 – Santa Cruz</p>
+          <p><strong>Cidade:</strong> Rio de Janeiro – RJ – CEP 23515-122</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title-icon">
+          <span><i class="fa-solid fa-map-location-dot"></i></span>
+          <h2>Localização</h2>
+        </div>
+
+        <div class="mapa-box">
+          <iframe
+            src="https://www.google.com/maps?q=R.%20Fernanda,%20140%20-%20Santa%20Cruz,%20Rio%20de%20Janeiro%20-%20RJ,%2023515-122&z=16&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer class="rodape">
+      Projeto criado por Igor Lima de Andrade • Curso de Programador BackEnd do Senai Maracanã 2026 - Prof Anthony
+      Freitas
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
